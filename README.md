@@ -6,13 +6,13 @@ should grab the required packages from the package manager:
 
 ```
 # Install dependencies (Linux).
-sudo apt-get install clangd
+sudo apt-get install clangd cmark-gfm
 pip install --user cpplint ruff
 
 # Install dependencies (macOS).
 brew install coreutils  # Provides gls for dired --group-directories-first support.
 brew install ripgrep    # Required for consult-ripgrep (project-wide search).
-brew install markdown   # Converts Markdown to HTML for Emacs previews.
+brew install cmark-gfm  # Converts GitHub-flavored Markdown to HTML.
 pip install --user cpplint ruff
 
 # Clone and run.
@@ -22,6 +22,9 @@ emacs -nw .
 
 ### Requires:
 - emacs 28.1+
+
+Press `C-c C-c p` in a Markdown buffer to preview it in your browser. Fenced
+`mermaid` blocks render as diagrams when the browser can load Mermaid from jsDelivr.
 
 ### Completion stack (Vertico + Consult)
 
