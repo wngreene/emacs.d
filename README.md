@@ -12,6 +12,7 @@ pip install --user cpplint ruff
 # Install dependencies (macOS).
 brew install coreutils  # Provides gls for dired --group-directories-first support.
 brew install ripgrep    # Required for consult-ripgrep (project-wide search).
+brew install markdown   # Converts Markdown to HTML for Emacs previews.
 pip install --user cpplint ruff
 
 # Clone and run.
